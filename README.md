@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Steven Perez
 
-### Senior Hardware & Software Engineer \| Embedded Systems \| Firmware \| Full-Stack Development \| AI Engineering
+### Hardware & Software Engineer \| Embedded Systems \| Firmware \| Full-Stack Development \| AI Engineering
 
 I'm an experienced engineer passionate about designing, developing, and
 delivering reliable technology solutions across both hardware and

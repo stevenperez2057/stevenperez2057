@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Steven Perez
 
-### Hardware & Software Engineer \| Embedded Systems \| Firmware \| Full-Stack Development \| AI Engineering
+### Hardware & Software Engineer
 
 I'm an experienced engineer passionate about designing, developing, and
 delivering reliable technology solutions across both hardware and

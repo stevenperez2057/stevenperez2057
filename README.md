@@ -46,15 +46,6 @@ technologies, and transforming ideas into practical, scalable products.
 -   PostgreSQL, MySQL, MongoDB, Redis
 -   System Architecture and Software Optimization
 
-### 🤖 AI & Machine Learning
-
--   Generative AI and LLM Integration
--   OpenAI and Claude APIs
--   Retrieval-Augmented Generation (RAG)
--   AI Agents and Agentic Workflows
--   LangChain and LangGraph
--   Machine Learning and Deep Learning
-
 ### 🛠️ Development Tools & Infrastructure
 
 -   Git and GitHub
@@ -89,9 +80,6 @@ web application, or integrating an AI-powered solution, I focus on:
 -   Advanced Electronics and PCB Engineering
 -   Firmware and Hardware Optimization
 -   Full-Stack Software Development
--   AI-Powered Applications
--   Robotics and Automation
--   Cloud and Distributed Systems
 
 ------------------------------------------------------------------------
 
